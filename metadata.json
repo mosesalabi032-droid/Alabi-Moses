@@ -1,0 +1,6 @@
+{
+  "name": "SmartResult",
+  "description": "A modern, cloud-based School Result Management System to manage student records, examinations, grades, calculations, and PDF reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
